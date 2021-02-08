@@ -1,6 +1,6 @@
 # Common parameters
 
-The following parameters are shared by several endpoints: mode, size, offset and sort.
+The following parameters are shared by several endpoints: `mode`, `size`, `offset` and `sort`.
 
 If not supplied, they defaults to the following:
 * mode = 'compact'
