@@ -26,3 +26,7 @@ Use 'mode' to specify the detail level for the output, using one of the followin
 * 'full' - full JSON output
 * 'compact' - subset, suitable for creating overview pages
 * 'tiny' - small subset
+
+## The 'output' parameter
+Use 'output' parameter to specify special output:
+* 'simple' - simple {id, title} output
