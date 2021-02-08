@@ -30,3 +30,4 @@ Use 'mode' to specify the detail level for the output, using one of the followin
 ## The 'output' parameter
 Use 'output' parameter to specify special output:
 * 'simple' - simple {id, title} output
+* 'flat' - flatten output
