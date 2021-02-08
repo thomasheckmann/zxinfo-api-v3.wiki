@@ -17,7 +17,7 @@ Using 'size' and 'offset' together can be used to implement paging or endless sc
 
 ## The 'sort' parameter
 Use 'sort' to specify how the returned items should be sorted, using one of the following values:
-* title_asc or title_desc (sort by title)
-* date_asc or date_desc   (sort by release date)
-* rel_asc or rel_desc     (sort by relevance score)
+* 'title_asc' or 'title_desc' (sort by title)
+* 'date_asc' or 'date_desc'   (sort by release date)
+* 'rel_asc' or 'rel_desc'     (sort by relevance score)
 
