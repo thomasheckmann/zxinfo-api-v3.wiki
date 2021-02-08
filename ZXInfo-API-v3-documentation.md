@@ -21,3 +21,8 @@ Use 'sort' to specify how the returned items should be sorted, using one of the 
 * 'date_asc' or 'date_desc'   (sort by release date)
 * 'rel_asc' or 'rel_desc'     (sort by relevance score)
 
+## The 'mode' parameter
+Use 'mode' to specify the detail level for the output, using one of the following values:
+* 'full' - full JSON output
+* 'compact' - subset, suitable for creating overview pages
+* 'tiny' - small subset
