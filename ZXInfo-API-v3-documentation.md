@@ -9,7 +9,7 @@ If not supplied, they defaults to the following:
 * sort = 'rel_desc'
 
 ## The 'offset' parameter
-Use 'offset' to specify from which offset (or page) the API should return items. First page is always offset=0. If the special input 'random' is used, a set of random items from the overall search result are returned. Use 'size' to control number of random items to return.
+Use 'offset' to specify from which offset (or page) the API should return items. First page is always offset=0. If the special input 'random' is used, a set of random items from the overall search result are returned. Use 'size' to control number of random items to return. Not all endpoint supports random - check documentation.
 
 ## The 'size' parameter
 Use 'size' to specify how many items pr. page, the API will then return up to this number of items.
@@ -31,3 +31,17 @@ Use 'mode' to specify the detail level for the output, using one of the followin
 Use 'output' parameter to specify special output:
 * 'simple' - simple {id, title} output
 * 'flat' - flatten output
+
+# Special constants
+Some constants can be used to simplify the request URL, instead of multiple `&param=val1&param=val2&param=val3`
+
+## machinetype
+The following constants are available:
+* ZXSPECTRUM - All ZX Spectrum variants
+* ZX81 - All ZX81 variants
+* PENTAGON - All Pentagon/Scorpion
+
+## genretype
+The following constants are available:
+* GAMES - All genres classified as games
+
